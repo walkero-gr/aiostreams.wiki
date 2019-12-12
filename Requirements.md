@@ -9,7 +9,7 @@ A full list of requirements per OS:
 **AmigaOS 4.1**
 * AmigaOS 4.1 FE upd1 installed
 * Python 2.5
-* [Pythonssl] (http://os4depot.net/?function=showfile&file=library/misc/pythonssl.lha)
+* [Pythonssl](http://os4depot.net/?function=showfile&file=library/misc/pythonssl.lha)
 * [ffplay](http://os4depot.net/?function=showfile&file=video/convert/ffmpeg.lha) for the online live streaming videos, or something equivalent. 
 * [mplayer](http://os4depot.net/index.php?function=search&tool=simple&f_fields=mplayer) for the online recorded videos, or something equivalent. 
 * internet access
