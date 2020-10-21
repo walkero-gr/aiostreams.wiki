@@ -1,6 +1,5 @@
 ### Supported Networks
 - Twitch.tv
-- Mixer.com
 - Vimeo.com
 - YouTube.com
 - Dailymotion.com
@@ -8,3 +7,4 @@
 - Dlive.tv
 - PeerTube
 - Wasd.tv
+- Lbry.tv
