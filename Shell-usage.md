@@ -3,7 +3,6 @@ All the scripts have a common way of usage, and I am trying to keep it that way,
 You can find usage information in the following sections, separated by network.
 
 - Twitch.tv
-- Mixer.com
 - Vimeo.com
 - YouTube.com
 - Dailymotion.com
@@ -11,6 +10,7 @@ You can find usage information in the following sections, separated by network.
 - Dlive.tv
 - PeerTube
 - Wasd.tv
+- Lbry.tv
 
 The scripts are developed to be used in shell, but some of their feature can be used inside a browser by adding actions to link menus that would use those scripts with the link URL. 
 
